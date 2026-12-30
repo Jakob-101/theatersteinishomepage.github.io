@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Besonderheiten</title>
+        <link rel="stylesheet" href="format.css">
+    </head>
+     <body>
+        <div id="anfang">
+        <div id="all">
+        <div id="menu">
+        <a class="menu" href="index.html">Startseite</a>
+    <a class="menu" href="gruppe.html">Unsere Mitglieder</a>
+      <a class="menu" href="Vorfuerungen.html">Unsere Vorführungen</a>
+      <a class="menu" href="interview.html">Erfahrungen</a>
+      <a class="menu" href="besonderheiten.html">Besonderheiten</a>
+      <a class="menu" href="stueck.html">Unser Stück 2026/2027</a>
+      <a class="menu" href="tickets.html">Tickets</a>
+      <a class="menu" href="impressum.html">Impressum</a>
+      <span class="version">Version 1.32</span>
+      </div>
+        <div id="title">
+        <h1>Besonderheiten</h1>
+        </div>
+        <div id="content">
+            <input type="text" id="eingabe"
+               placeholder="z.B Startseite,Tickets,Stück..">
+
+        <button class="suche" onclick="pruefen()">Suchen</button>
+              <script>
+        function pruefen() {
+            let text = document.getElementById("eingabe").value;
+
+            if (text.trim() === "Mitglieder") {
+                window.location.href = "gruppe.html";
+            } 
+            if (text.trim() === "Neues") {
+                window.location.href = "neues.html";
+            } 
+            if (text.trim() === "Startseite") {
+                window.location.href = "index.html";
+            } 
+             if (text.trim() === "Impressum") {
+                window.location.href = "impressum.html";
+            } 
+             if (text.trim() === "Erfahrungen") {
+                window.location.href = "interview.html";
+            } 
+             if (text.trim() === "Stück") {
+                window.location.href = "stueck.html";
+            } 
+             if (text.trim() === "Tickets") {
+                window.location.href = "tickets.html";
+            } 
+             if (text.trim() === "Besonderheiten") {
+                window.location.href = "besonderheiten.html";
+            } 
+        }
+    </script>
+    <br>
+    <br>
+    <ul class="x">
+        <li>Jährliche Übernachtung in der Schule</li>
+            <ul>
+                <li>Jedes Jahr übernachten alle Mitglieder der <a href="index.html">Theater-Steinis</a> an einem Wochenende gemeinsam in der Schule.</li>
+                <li>Dabei wird das gesamte Stück 2-3 mal von Anfang bis Ende geprobt</li>
+                <li>Am Abend wird gemeinsam Pizza bestellt und in der Cafeteria gegessen</li>
+                <li>Die Jüngeren schlafen in der Aula, die Älteren in mehreren Klassenräumen</li>
+                <li>Es gibt öfters etwa 30min Pausen in den die Mitglieder etwas Zeit für sich und Ihre Freunde haben</li>
+       
+        </ul>
+            </ul>
+        <br>
+        <ul class="x">
+        <li>Musikfahrt</li>
+        <ul>
+        <li>Im Jahr 2026 gab es das erste mal eine Zusammenarbeit mit dem Orchester</li>
+        <li>Im Rahmen dieser Zusammenarbeit durfte die Theater-Steinis mit auf die Musikfahrt</li>
+        <li>Bei dieser Fahrt wurde fast durchgehend geprobt. Es gab einen Probenplan für maximale Effizienz</li>
+        <li>Die Schüler haben auf 4-5er Zimmern übernachtet und ihre Freizeit verbracht</li>
+        <li>Gegessen wurde morgens,abends und mittags zussammen</li>
+        <li>Das Feedback fiehl <strong>sehr positiv</strong> aus</li>
+        </ul>
+            </ul>
+            <img class="Musik" src="Bilder/musikfahrt.jpeg" alt="Musikfahrtprobe">
+        </div>
+         </div>
+    <div id="unten">
+                <footer>Homepage Theater-Steinis | <a href="impressum.html">Impressum</a> | Informatik Facharbeit 2026</footer>
+         </div>
+ 
+       </div>
+    </body>
+</html>
+           
+           
+            
+            
+            
+ 

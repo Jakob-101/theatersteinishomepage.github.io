@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Theater-Steinis-Hompepage</title>
+        <link rel="stylesheet" href="format.css">
+    </head>
+    
+     <body>
+        <div id="anfang">
+        <div id="all">
+        <div id="menu">
+        <a class="menu" href="index.html">Startseite</a>
+    
+    <a class="menu" href="gruppe.html">Unsere Mitglieder</a>
+      <a class="menu" href="Vorfuerungen.html">Unsere Vorführungen</a>
+      <a class="menu" href="interview.html">Erfahrungen</a>
+      <a class="menu" href="besonderheiten.html">Besonderheiten</a>
+      <a class="menu" href="stueck.html">Unser Stück 2026/2027</a>
+      <a class="menu" href="tickets.html">Tickets</a>
+      <a class="menu" href="impressum.html">Impressum</a>
+      <span class="version">Version 1.32</span>
+      </div>
+        <div id="title">
+        <h1>Die Theater-Steinis</h1>
+        </div>
+        <div id="content">
+            <input type="text" id="eingabe"
+               placeholder="z.B Startseite,Tickets,Stück..">
+<!--Ab hier nicht bewerten , da die Suche nur ein netter Zusatz ist-->
+        <button class="suche" onclick="pruefen()">Suchen</button>
+              <script>
+        function pruefen() {
+            let text = document.getElementById("eingabe").value;
+
+            if (text.trim() === "Mitglieder") {
+                window.location.href = "gruppe.html";
+            } 
+            if (text.trim() === "Neues") {
+                window.location.href = "neues.html";
+            } 
+            if (text.trim() === "Startseite") {
+                window.location.href = "index.html";
+            } 
+             if (text.trim() === "Impressum") {
+                window.location.href = "impressum.html";
+            } 
+             if (text.trim() === "Erfahrungen") {
+                window.location.href = "interview.html";
+            } 
+             if (text.trim() === "Stück") {
+                window.location.href = "stueck.html";
+            } 
+             if (text.trim() === "Tickets") {
+                window.location.href = "tickets.html";
+            } 
+             if (text.trim() === "Besonderheiten") {
+                window.location.href = "besonderheiten.html";
+            } 
+        }
+        <!--Ab hier wieder Bewerten-->
+    </script>
+    <br>
+    <br>
+    <h2>Über Uns</h2>
+    <p class="uns">
+        Wir sind die <a href="index.html">Theater-Steinis</a> oder auch
+        die Theater-AG vom FSG. Die AG wird von<br> Frau Hormann und ein Paar
+        Schüler:innen ab der 10.Klasse geleitet. Wir haben ca. 50 <a href="gruppe.html">Mitglieder</a>.<br>
+        Jedes Jahr wird im laufe des ersten Halbjahres ein Stück von unserem Leitungsteam <span>SELBST</span> geschrieben.<br>
+        Dieses wird dann nach den Winterferien herausgegeben.Danach wird ca. ein Halbesjahr , bis<br>
+        zur <a href="Vorfuerungen.html">Aufführung</a> geprobt.Die Aufführung findet immer ende Juni im Rahmen<br>
+        des Festivals: <span>"Junges Theater Lünen"</span> im Heinz-Hilpert-Theater statt.Es gibt keine Castings<br>
+        oder ähnliches - wer Lust auf Schauspielern hat kann freiwillig jeden <span>Donnerstag in der 7. Stunde in die Aula kommen.</span><br>
+        Eine Besonderheit der Theater-AG ist, dass wirklich JEDER eine Rolle mit Text erhält egal wie jung oder alt,<br>
+        groß oder klein, schlecht oder gut er oder sie ist! - Bei uns wird jeder gleich behandelt!<br>
+        ~Theater-Team
+    </p>
+            <img src="Bilder/gruppe2026_.jpg" alt="Gruppenfoto der Theater-Steinis" width="600px">
+    </div>
+    <br style="clear:both">
+    </div>
+    <div id="unten">
+                <footer>Homepage Theater-Steinis | <a href="impressum.html">Impressum</a> | Informatik Facharbeit 2026</footer>
+            </div>
+            </div>
+     </body>
+</html>

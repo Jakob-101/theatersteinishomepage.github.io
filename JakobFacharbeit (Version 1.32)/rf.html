@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Roter Faden</title>
+        <link rel="stylesheet" href="format.css">
+    </head>
+     <body>
+        <div id="anfang">
+        <div id="all">
+        <div id="menu">
+        <a class="menu" href="index.html">Startseite</a>
+    
+    <a class="menu" href="gruppe.html">Unsere Mitglieder</a>
+      <a class="menu" href="Vorfuerungen.html">Unsere Vorführungen</a>
+      <a class="menu" href="interview.html">Erfahrungen</a>
+      <a class="menu" href="besonderheiten.html">Besonderheiten</a>
+      <a class="menu" href="stueck.html">Unser Stück 2026/2027</a>
+      <a class="menu" href="tickets.html">Tickets</a>
+      <a class="menu" href="impressum.html">Impressum</a>
+      <span class="version">Version 1.32</span>
+      </div>
+        <div id="title">
+            <h1>Roter Faden</h1>
+             
+            </div>
+            <div id="content">
+                <input type="text" id="eingabe"
+               placeholder="z.B Startseite,Tickets,Stück..">
+
+        <button class="suche" onclick="pruefen()">Suchen</button>
+              <script>
+        function pruefen() {
+            let text = document.getElementById("eingabe").value;
+
+            if (text.trim() === "Mitglieder") {
+                window.location.href = "gruppe.html";
+            } 
+            if (text.trim() === "Neues") {
+                window.location.href = "neues.html";
+            } 
+            if (text.trim() === "Startseite") {
+                window.location.href = "index.html";
+            } 
+             if (text.trim() === "Impressum") {
+                window.location.href = "impressum.html";
+            } 
+             if (text.trim() === "Erfahrungen") {
+                window.location.href = "interview.html";
+            } 
+             if (text.trim() === "Stück") {
+                window.location.href = "stueck.html";
+            } 
+             if (text.trim() === "Tickets") {
+                window.location.href = "tickets.html";
+            } 
+             if (text.trim() === "Besonderheiten") {
+                window.location.href = "besonderheiten.html";
+            } 
+              if (text.trim() === "Besonderheiten") {
+                window.location.href = "besonderheiten.html";
+            } 
+        }
+    </script>
+    <br>
+    <br>
+    <h2 class="stueck">Beschreibung
+    </h2>
+    <p>Seit 15 Jahren nehmen die Theatersteinis an dem Fes-
+tival Junges Theater Lünen teil.
+Mit ihrem modernen Stück „Roter Faden“<br> wird etwas
+Neues probiert - ob es den Theatersteinis gelingt?<br>
+Davon müssen Sie sich selbst überzeugen. Finden Sie
+den roten Faden?<br>
+<br><strong>Eine selbstgeschriebene Inszenierung, geprägt von
+humorvollen Dialogen,<br> tiefgründigen Gesprächen und
+vor allem Liebe zum Detail.</strong><br>
+<br>
+Ein Theaterstuck von <span>Jolande Fleischmann</span>, <span>Felix
+Scholtissek</span>, <span>Amelie Budde</span>, <span>Paula
+Platte</span><br>
+
+    </p>
+    <h2 class="stueck">Darsteller
+    </h2>
+    <p>
+        Zelal Aydemir, Aleksandra Baskal, Hannah Becker, Doga Biz, Juri Böck,<br>
+         Amelie
+Budde, Pascal Czub, Atilla Han Demirci, Julian Erpelding, Jolande Fleischmann,<br>
+ Fidan Gashi, Paula
+Hees, Emma Illgner, Anastassia Kähm, Daria Kapusciok,<br>
+ Jessika Kindsvater, Eliz Kivilcim, Sonja Kratz,
+Henry Kudella, Richard Kudella, Eren Kumaç,<br> Melissa Kumaç, Hannah-Sophie Lichtenberg,
+ Jelle Lüke,
+Emily Platte, Patricia Podeszwa, <br>Tom Rattay, Adrian Schneider,
+ Felix Scholtissek, Anni Schulte, Jakob
+Stein,<br> Amelie Tara Stenzel, David Strübig, Nayla Thomae,<br>
+ Mia Walla, Maja Wyzgol
+    </p>
+   <h2 class="stueck">Details</h2>
+   <ul class="q">
+    <li>Donnerstag</li>
+<li>01.06.2023</li>
+<li>19:00 Uhr</li>
+<li>70 Min. ohne Pause</li>
+<li>ab 8 Jahre</li>
+   </ul>
+    </div>
+    </div>
+    <div id="unten">
+                <footer>Homepage Theater-Steinis | <a href="impressum.html">Impressum</a> | Informatik Facharbeit 2026</footer>
+            </div>
+            </div>
+     </body>
+</html>

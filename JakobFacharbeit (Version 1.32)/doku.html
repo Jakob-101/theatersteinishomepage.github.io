@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Theater-Steinis-Dokumentation</title>
+        <link rel="stylesheet" href="format.css">
+    </head>
+    
+     <body>
+        <div id="anfang">
+        <div id="all">
+        <div id="menu">
+        <a class="menu" href="index.html">Startseite</a>
+    <a class="menu" href="gruppe.html">Unsere Mitglieder</a>
+      <a class="menu" href="Vorfuerungen.html">Unsere Vorführungen</a>
+      <a class="menu" href="interview.html">Erfahrungen</a>
+      <a class="menu" href="besonderheiten.html">Besonderheiten</a>
+      <a class="menu" href="stueck.html">Unser Stück 2026/2027</a>
+      <a class="menu" href="tickets.html">Tickets</a>
+      <a class="menu" href="impressum.html">Impressum</a>
+      <span class="version">Version 1.32</span>
+      </div>
+        <div id="title">
+        <h1>Dokumentation</h1>
+        </div>
+        <div id="content">
+            <input type="text" id="eingabe"
+               placeholder="z.B Startseite,Tickets,Stück..">
+<!--Ab hier nicht bewerten , da die Suche nur ein netter Zusatz ist-->
+        <button class="suche" onclick="pruefen()">Suchen</button>
+              <script>
+        function pruefen() {
+            let text = document.getElementById("eingabe").value;
+
+            if (text.trim() === "Mitglieder") {
+                window.location.href = "gruppe.html";
+            } 
+            if (text.trim() === "Neues") {
+                window.location.href = "neues.html";
+            } 
+            if (text.trim() === "Startseite") {
+                window.location.href = "index.html";
+            } 
+             if (text.trim() === "Impressum") {
+                window.location.href = "impressum.html";
+            } 
+             if (text.trim() === "Erfahrungen") {
+                window.location.href = "interview.html";
+            } 
+             if (text.trim() === "Stück") {
+                window.location.href = "stueck.html";
+            } 
+             if (text.trim() === "Tickets") {
+                window.location.href = "tickets.html";
+            } 
+             if (text.trim() === "Besonderheiten") {
+                window.location.href = "besonderheiten.html";
+            } 
+        }
+    </script>
+    <br>
+    <br>
+            <p>Auf dieser Website findet man alle Wichtigen Informationen über die Theater Steinis,<br>
+            schnell und einfach. Bevor dem Start des Arbeits-Zeitraums habe ich mir ein Thema ausgedacht<br>
+            und mit Frau Hormann alles abgeklärt. <strong>Ich habe auch ein paar neue Erweiterungsbausteine eingebaut.<br> 
+                Hier sind <span>einiege</span> Beispiele:</strong>
+            </p>
+           
+            <ul class="y">
+            <li>CSS Variablen <span>(CSS)</span></li>
+            <ul>
+                <li>Man definiert sie am Anfang mit :root zb: :root{--f1:red;}</li>
+                <li>Man benennt sie beliebig zb. f1</li>
+                <li>Man fügt sie zb. so ein color:var(--f1) </li>
+                </ul>
+            </ul>
+                  <ul class="z">
+            <li>Opacity <span>(CSS)</span></li>
+                <ul>
+                    <li>Ändert die Transparenz von etwas</li>
+                <li>1=Komplett sichtbar</li>
+                <li>0=Unsichtbar</li>
+                </ul>
+            </ul>
+            <ul class="y">
+            <li>#all >footer:first-of-type <span>(CSS)</span></li>
+            <ul>
+          <li>#all=Zählt nur für die Id all</li>
+          <li>footer:first-of-type=Zählt nur für den ersten footer</li>
+          </ul>
+            </ul>
+                <ul class="z">
+            <li>Transition <span>(CSS)</span></li>
+            <ul>
+                <li>Macht das eine Veränderung bei :hover in einem <br>
+                    gewissen Zeitraum erfolgt </li>
+                <li>Macht zb. das eine neue Hintergrundfarbe langsam <br>einblendet</li>
+                </ul>
+            </ul>
+      <ul class="y">
+            <li>footer <span>(HTML)</span></li>
+            <ul>
+          <li>Eine Fußnote</li>
+          <li>Zb. für das Website-Ende</li>
+          </ul>
+            </ul>
+           <ul class="z">
+            <li>Suche <span>(Java;KI)</span></li>
+            <ul>
+                <li>Öffnet die gesuchte Seite</li>
+                <li>Funktioniert durch eine funktion die eine <br>bestimmte Datei je nach Input öffnet</li>
+                </ul>
+            </ul>
+            </div>
+            </div>
+         
+         <div id="unten">
+                <footer>Homepage Theater-Steinis | <a href="impressum.html">Impressum</a> | Informatik Facharbeit 2026</footer>
+         </div>
+         </div>
+    </body>
+</html>

@@ -1,0 +1,401 @@
+            body
+            {text-align: center;
+            background-color: darkcyan;
+                font-family: sans-serif;
+            }
+/*Erweiterung*/
+            :root
+            { --hf1:#D3D091 ;
+              --hf2: #C7D091;
+              --hf3:#6e9060;
+             --hf4:#C7C091;
+             --hf6:#78a043;
+                --hf5:deepskyblue;
+              --f1:red;
+              --f2:blueviolet;
+              --f3:blue;
+              --m1:0% auto;
+            }
+            h1
+            {text-align: center;
+            text-decoration: underline;
+            font-weight: bold;
+            color: navy;
+            padding: 8px;
+            margin: var(--m1);
+                
+            }
+            h2
+            {text-align: center;
+            font-weight: bold;
+            color: navy;
+            }
+           h2.q
+            {text-align: center;
+            font-weight: bold;
+            color: navy;
+            margin-left: 335px;}
+            h2.stueck
+            {border-bottom: solid;
+            }
+            a
+            {text-align: center;
+            text-decoration: double;
+            font-size: larger;
+            color: var(--f3);
+          }
+           p
+           {border: solid;
+            width: fit-content;
+               margin: 30px auto;
+               margin-top: 50px;
+             background-color: var(--hf4);
+             padding: 10px;
+     font-family: sans-serif;
+     margin-bottom: 10px;
+              }
+p.imp
+{margin: 50px;
+margin-bottom: 5px;
+margin-top: 5px;}
+            a.menu
+            {text-align: center;
+          color: var(--f3);
+          font-weight: bold;
+        display: block;
+        opacity: 0.9;
+        padding: 10px;
+        border-bottom: solid;
+        border-bottom-color:black;
+         
+        padding-bottom: 10px;
+          }  
+           a.menu:hover
+            {color: black;
+            background-color:goldenrod;
+                /*Erweiterung*/
+            transition: 0.5s;
+                /*Erweiterung*/
+            opacity: 1;
+            margin-left: 20px;
+            }  
+            a.menu:active
+            {background-color: var(--hf6);
+            transition: none;}
+            a:hover
+            {color: var(--f2);
+            text-decoration: underline;
+            transition: 0.3s;
+          }
+          #menu >a:first-of-type
+          {text-decoration: underline;
+            background-color: var(--hf6);
+          }
+          #menu >a:first-of-type:hover
+              {color: black;
+            background-color:goldenrod;
+                /*Erweiterung*/
+            transition: 0.5s;
+                /*Erweiterung*/
+            opacity: 1;
+            margin-left: 20px;
+             }
+            table
+            {text-align: center;
+            background-color: var(--hf2);
+            margin: 0% auto; 
+            border-color: black;
+            border-style: solid;
+            border-radius: 8px;
+                border-collapse: collapse;
+            }
+table.time
+{padding: 10px;
+margin: 50px auto;}
+th.wir
+{border-color: black;
+            border-style: solid;
+            border-radius: 8px;
+            }
+            td.wir
+            {
+            border-color: black;
+            border-style: solid;
+            border-radius: 8px;
+            }
+            table.wir
+            {text-align: center;
+            background-color: var(--hf2);
+            margin: 0% auto; 
+            border-color: black;
+            border-style: solid;
+            border-radius: 8px;
+          padding: 5px;
+            margin: 50px auto;
+            margin-bottom: 5px;
+            
+          }
+       
+          
+            td
+            {border-bottom: solid;
+            border-right: solid;
+          padding: 4px;}
+          th
+          {border-bottom: solid;
+            border-right: solid;
+          padding: 4px;}
+            td.zeit
+            {border-color: black;
+            border-style: solid;
+            border-radius: 8px;}
+             th.zeit
+            {border-color: black;
+            border-style: solid;
+            border-radius: 8px;}
+            span
+            {color: var(--f1);
+            font-weight: bold;}
+            span.dev
+            {color: dodgerblue;
+            font-weight: bold;}
+            span.version
+            {float: right;
+            padding: 3px;
+        color:var(--hf5);}
+            img
+            {margin-right: auto;
+            height: 350px;
+            margin: 20px auto;
+            }
+            img.bewertung
+            {margin-top: 10px;
+            
+            border-style: groove;
+            border-radius: 24px;
+            width: 250px;
+                height: 60px;
+            }
+            img.karte
+            {
+            margin-left: 20px;
+            border-radius: 20px;
+            border-color: black;
+            margin-top: 50px;
+               }
+               img.jakob
+               {float: left;
+              margin-left: 10px;
+              margin-bottom: 10px;
+              margin-top: 10px;
+              margin: 10px;}
+              img.Musik
+              {float: left;
+              max-height: 300px;
+              margin-top: 0%;
+            border: solid;}
+             img.RF
+              {float: left;
+              max-height: 300px;
+              margin-top: 300px;
+              margin-left: 25px;
+            border: 4px solid;
+          border-color: var(--hf3);
+        }
+            li
+           {padding: 5px;}
+            li.oben
+            {font-weight: bold;
+            font-size: larger;
+            text-decoration: underline;}
+            ul
+            {margin: 0% auto;
+            width: fit-content;
+            list-style-position:inside;
+            text-align: left;
+            padding: 10px;
+           }
+           ul.x
+           {
+            width: fit-content;
+            list-style-position: inside;
+            font-weight: bold;
+           border-style: dashed;
+           border-radius: 8px;
+           text-align: left;
+           background-color: var(--hf6);
+          margin: 25px;
+          float:left;
+      }
+       ul.q
+           {
+            width: fit-content;
+            list-style-position: inside;
+            font-weight: bold;
+           border-style: dashed;
+           border-radius: 8px;
+           text-align: left;
+           background-color: var(--hf6);
+          margin-top: 300px;
+          margin: var(--m1);
+      }
+      
+          footer
+          {font-weight: 200;
+          text-decoration: underline;
+         color:white;
+               margin-top: 6px;
+         font-family:cursive;
+        }
+        footer.u
+        {font-weight: 200;
+          text-decoration: underline;
+         color:dodgerblue;
+               margin-top: 0px;
+         font-family:cursive;
+         float: left;
+         text-align: left;
+         margin-bottom: 0px;
+        }
+ul.y
+{
+            width: fit-content;
+            list-style-position: inside;
+            font-weight: bold;
+           border-style: dashed;
+           border-radius: 8px;
+           text-align: left;
+           background-color: var(--hf6);
+         float: left;
+         min-width: 500px;
+           margin-left: 20px;
+            margin-top: 15px;
+         }
+ul.z
+{
+            width: fit-content;
+            margin-right: 20px;
+            margin-top: 15px;
+            list-style-position: inside;
+            font-weight: bold;
+           border-style: dashed;
+           border-radius: 8px;
+           text-align: left;
+           background-color: var(--hf6);
+         float: right;
+max-width: 700px;
+min-width: 500px;}
+        button
+        {width: 200px;
+          height: 25px;
+        background-color: #78a043;
+         opacity: 0.7;
+        font-weight: bold;
+      text-decoration: underline;}
+      button.suche
+     {width: 100px;
+    float: right;
+  margin: 7px;
+ }
+ button.gruppe
+ {margin: var(--m1);
+ display: flow-root;
+float: left;}
+        button:hover
+        {background-color: var(--hf3);
+        opacity: 1;
+        transform: scale(1.05);
+        color: navy;
+      transition: 0.15s;}
+        input
+        {width: 180px;
+        float: right;
+        background-color:#C7D091;
+        margin: 7px;
+        }
+         #title
+         {background-color:var(#C7C091);
+          text-align: center;
+           border-bottom: solid;
+        }
+        #menu
+        {background-color: var( --hf3);
+        width:200px;
+        color: var(--f3);
+        float: left;
+        padding: 2px;
+        text-align: center;
+            display: block;
+            border-bottom: solid;
+            border-bottom-color: black;
+        }
+        #all
+        {text-align: center;
+        width: 1500px;
+            margin: var(--m1);
+            background-color:var(--hf2);
+            height: 1000px;
+            border-style: solid;
+            margin-top: 70px;
+       }
+       #content
+       {width: 1296px;
+      background-color:var(--hf1);
+           float: right;
+           height: 940px;
+           
+}
+     #content >h2:first-of-type
+{text-decoration: underline;}
+/*Erweiterung*/
+#all >footer:first-of-type
+{font-weight: 200;
+          text-decoration: underline;
+         color:cornflowerblue;
+         font-family:cursive;}
+#unten
+{text-align: center;
+margin: var(--m1);
+margin-left: 230px ;}
+#unten a
+{font-weight: 200;
+          text-decoration: none;
+        color:floralwhite;
+         font-family:cursive;}
+ #unten a:hover
+ {color: var(--f3);   
+     transition: 0.3s;}
+#links
+{float: left;
+margin-left: 60px;
+padding: 10px;
+border:solid;
+background-color: var(--hf2);}
+#rechts
+{float: right;
+margin-right: 60px;
+padding: 10px;
+border:solid;
+background-color: var(--hf2);}
+#anfang
+{background-color: darkcyan;
+opacity: 0;
+width: 200%;
+height: 200%;
+
+}
+#anfang:hover
+{opacity:1 ;
+transition: 0.8s;
+width: 100%;
+min-height: 100vh;
+background-color: darkcyan;
+    /*Erweiterung*/
+display: flow-root;
+
+}
+#linkswir
+{float: left;
+  margin-left: 50px;
+  margin-bottom: 0%;
+}

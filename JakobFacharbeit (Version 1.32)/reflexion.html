@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Reflexion</title>
+       <link rel="stylesheet" href="format.css">
+       <style>
+       </style>
+    </head>
+    <body>
+        <div id="anfang">
+      <div id="all">
+      <div id="menu">
+         <a class="menu" href="index.html">Startseite</a>
+    <a class="menu" href="neues.html">Neuigkeiten</a>
+    <a class="menu" href="gruppe.html">Unsere Mitglieder</a>
+      <a class="menu" href="Vorfuerungen.html">Unsere Vorführungen</a>
+      <a class="menu" class="lol" href="interview.html">Erfahrungen</a>
+      <a class="menu" href="besonderheiten.html">Besonderheiten</a>
+      <a class="menu" href="stueck.html">Unser Stück 2026/2027</a>
+       <a class="menu" href="tickets.html">Tickets</a>
+       <a class="menu" href="impressum.html">Impressum</a>
+      <span class="version">Version 1.32</span>
+      </div>
+         <div id="title"> 
+        <h1>Reflexion</h1>
+         </div>
+         <div id="content">
+            <input type="text" id="eingabe"
+               placeholder="z.B Startseite,Tickets,Stück..">
+
+        <button class="suche" onclick="pruefen()">Suchen</button>
+              <script>
+        function pruefen() {
+            let text = document.getElementById("eingabe").value;
+
+            if (text.trim() === "Mitglieder") {
+                window.location.href = "gruppe.html";
+            } 
+            if (text.trim() === "Neues") {
+                window.location.href = "neues.html";
+            } 
+            if (text.trim() === "Startseite") {
+                window.location.href = "index.html";
+            } 
+             if (text.trim() === "Impressum") {
+                window.location.href = "impressum.html";
+            } 
+             if (text.trim() === "Erfahrungen") {
+                window.location.href = "interview.html";
+            } 
+             if (text.trim() === "Stück") {
+                window.location.href = "stueck.html";
+            } 
+             if (text.trim() === "Tickets") {
+                window.location.href = "tickets.html";
+            } 
+             if (text.trim() === "Besonderheiten") {
+                window.location.href = "besonderheiten.html";
+            } 
+        }
+    </script>
+             <p>
+Ich habe über die letzten 4 Wochen die Homepage der Theater-Steinis erstellt. Dabei gab es einige Hürden, die ich überwinden musste.<br>
+Eine dieser Hürden war die Farbauswahl. Zu Beginn des Arbeitszeitraums konnte ich einfach keine passende Farbpalette finden. Deshalb habe<br>
+ich KI zum Sammeln von Ideen genutzt. Meine aktuelle Farbpalette besteht überwiegend aus verschiedenen Grün-, Khaki- und Strohtönen. Mit dieser<br>
+Auswahl bin ich nur teilweise zufrieden, da sie etwas unmodern wirkt. Das könnte ich beim nächsten Mal definitiv besser machen. Es gab auch viele<br>
+Probleme mit den Fotos. Da diese mit einer Kamera aufgenommen worden waren, erhielt ich sie im CR2-Format und musste jedes einzelne Bild<br>
+in das richtige Format umwandeln. Anschließend habe ich die Bilder mithilfe von Canva zu mehreren Collagen zusammengestellt. Eine sehr gute Idee, die<br>
+mir gekommen ist, war das Einbauen einer Suchfunktion. Diese findet man oben rechts auf dem Bildschirm. Mit ihr kann man fast jede Seite schnell und<br>
+einfach erreichen. Die Suche wurde so gut wie vollständig mit KI erstellt, weshalb sie nicht bewertet werden soll. Eine weitere sehr gute<br>
+Idee war meiner Meinung nach der Starteffekt. Wenn man eine Seite öffnet, schwebt der Block ins Bild und wird langsam eingeblendet. Dies habe ich<br>
+mithilfe eines sehr großen Div-Blocks geschafft, der den gesamten Bildschirm einnimmt. Wenn man über diesen Block hovert, was aufgrund seiner Größe<br>
+ständig der Fall ist, verändern sich beispielsweise die Breite und die Transparenz. Dass es wie eine Animation aussieht, konnte ich mit dem CSS-Befehl<br>
+transition erreichen. Das einzige Problem, das dabei aufgetreten ist, ist, dass die Animation erneut abgespielt wird, wenn man den Cursor aus<br>
+dem Bildschirm bewegt. Beim nächsten Mal könnte ich einen Befehl verwenden, der besser für diesen Zweck geeignet ist.<br>
+
+             </p>
+             </div>
+         </div>
+         <div id="unten">
+                <footer>Homepage Theater-Steinis | <a href="impressum.html">Impressum</a> | Informatik Facharbeit 2026</footer>
+            </div>
+         </div>
+    </body>
+</html>

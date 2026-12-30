@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Arbeitszeit-Tabelle</title>
+        <link rel="stylesheet" href="format.css">
+    </head>
+     <body>
+        <div id="anfang">
+        <div id="all">
+        <div id="menu">
+        <a class="menu" href="index.html">Startseite</a>
+    <a class="menu" href="gruppe.html">Unsere Mitglieder</a>
+      <a class="menu" href="Vorfuerungen.html">Unsere Vorführungen</a>
+      <a class="menu" href="interview.html">Erfahrungen</a>
+      <a class="menu" href="besonderheiten.html">Besonderheiten</a>
+      <a class="menu" href="stueck.html">Unser Stück 2026/2027</a>
+      <a class="menu" href="tickets.html">Tickets</a>
+      <a class="menu" href="impressum.html">Impressum</a>
+      <span class="version">Version 1.32</span>
+      </div>
+        <div id="title">
+        <h1>Arbeitszeit-Tabelle</h1>
+        </div>
+        <div id="content">
+            <input type="text" id="eingabe"
+               placeholder="z.B Startseite,Tickets,Stück..">
+
+        <button class="suche" onclick="pruefen()">Suchen</button>
+              <script>
+        function pruefen() {
+            let text = document.getElementById("eingabe").value;
+
+            if (text.trim() === "Mitglieder") {
+                window.location.href = "gruppe.html";
+            } 
+            if (text.trim() === "Neues") {
+                window.location.href = "neues.html";
+            } 
+            if (text.trim() === "Startseite") {
+                window.location.href = "index.html";
+            } 
+             if (text.trim() === "Impressum") {
+                window.location.href = "impressum.html";
+            } 
+             if (text.trim() === "Erfahrungen") {
+                window.location.href = "interview.html";
+            } 
+             if (text.trim() === "Stück") {
+                window.location.href = "stueck.html";
+            } 
+             if (text.trim() === "Tickets") {
+                window.location.href = "tickets.html";
+            } 
+              if (text.trim() === "Besonderheiten") {
+                window.location.href = "besonderheiten.html";
+            }
+        }
+    </script>
+            <table class="time">
+                <tr><th class="zeit">Datum/Ort</th><th class="zeit">Zeit</th><th class="zeit">Thema</th><th class="zeit">KI</th></tr>
+                <tr><td class="zeit">Vor dem 17.11</td><td class="zeit">-</td><td class="zeit">Recherche, Einverständniserklärungen und Zusammenarbeits Anfrage</td><td class="zeit">Nein</td></tr>
+                <tr><td class="zeit">17.11 Schule</td><td class="zeit">ca.30min</td><td class="zeit">Überdenkung des Layouts</td><td class="zeit">Ja(Ideen Sammeln)</td></tr>
+                <tr><td class="zeit">18.11 Zuhause</td><td class="zeit">ca.200min</td><td class="zeit">Erstellung des Layouts + Eintragen erster Werte (Version 1.0-1.11)</td><td class="zeit">Ja für das Impressum</td></tr>
+            <tr><td class="zeit">23.11 Schule</td><td class="zeit">90min</td><td class="zeit">Layout überarbeitung</td><td class="zeit">Ja zum Ideen Sammeln</td></tr>
+            <tr><td class="zeit">26.11 Zuhause</td><td class="zeit">ca.75min</td><td class="zeit">Farben verändert und "Unser Stück"(Version 1.2)</td><td class="zeit">Nein</td></tr>
+            <tr><td class="zeit">27.11 Zuhause</td><td class="zeit">ca.30min</td><td class="zeit">Suche hinzugefügt</td><td class="zeit">Ja (Suche komplett)</td></tr>
+            <tr><td class="zeit">28.11 Zuhause</td><td class="zeit">ca.40min</td><td class="zeit">Vorführungs Liste(Beispiele) und Who wants to live forerver hinzugefüt</td><td class="zeit">Nein</td></tr>
+            <tr><td class="zeit">29.11 Zuhause</td><td class="zeit">ca.30min</td><td class="zeit">Roter Faden hinzugefügt</td><td class="zeit">Nein</td></tr>
+            <tr><td class="zeit">30.11 Schule</td><td class="zeit">90min</td><td class="zeit">Mitschülern geholfen und Besonderheiten</td><td class="zeit">Nein</td></tr>
+            <tr><td class="zeit">01.12 Schule</td><td class="zeit">45min</td><td class="zeit">Bugs und Besonderheiten</td><td class="zeit">Nein</td></tr>
+            <tr><td class="zeit">03.12 Zuhause</td><td class="zeit">40min</td><td class="zeit">Vorführungs Liste</td><td class="zeit">Nein</td></tr>
+            <tr><td class="zeit">04.12 Zuhause</td><td class="zeit">35min</td><td class="zeit">Start Animation</td><td class="zeit">Nein</td></tr>
+            <tr><td class="zeit">07.12 Schule</td><td class="zeit">90min</td><td class="zeit">Schülern helfen</td><td class="zeit">Nein</td></tr>
+            <tr><td class="zeit">08.12 Schule</td><td class="zeit">45min</td><td class="zeit">Dokumentation</td><td class="zeit">Nein</td></tr>
+            <tr><td class="zeit">10.12 Zuhause</td><td class="zeit">ca.135min</td><td class="zeit">Mitgliederliste+Bugs beheben(Version 1.3)</td><td class="zeit">Nein</td></tr>
+            <tr><td class="zeit">11.12 Zuhause</td><td class="zeit">ca.30min</td><td class="zeit">Kleine Änderungen am Layout+Bugs beheben</td><td class="zeit">Nein</td></tr>
+             <tr><td class="zeit">13.12 Zuhause</td><td class="zeit">ca.75min</td><td class="zeit">Mitglieder Fotos</td><td class="zeit">Nein</td></tr>
+              <tr><td class="zeit">14.12 Schule</td><td class="zeit">90min</td><td class="zeit">Personen helfen+Reflexion+Bugs beheben</td><td class="zeit">Ja um Rechtschreibfehler zu korriegieren</td></tr>
+               <tr><td class="zeit">14.12 Zuhause</td><td class="zeit">ca.50min</td><td class="zeit">Wiederholung(Verlorener Speicherstand)+Feinschliff(Version 1.31)</td><td class="zeit">Nein</td></tr>
+            <tr><td class="zeit">15.12 Schule</td><td class="zeit">35min</td><td class="zeit">Feinschliff(Version 1.32)</td><td class="zeit">Nein</td></tr>
+            </table>
+         </div>
+         </div>
+         <div id="unten">
+                <footer>Homepage Theater-Steinis | <a href="impressum.html">Impressum</a> | Informatik Facharbeit 2026</footer>
+            </div>
+            </div>
+    </body>
+</html>
+        
+    

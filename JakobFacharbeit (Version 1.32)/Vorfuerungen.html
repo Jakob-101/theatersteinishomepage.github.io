@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Unsere Vorführungen</title>
+        <link rel="stylesheet" href="format.css">
+    </head>
+     <body>
+        <div id="anfang">
+        <div id="all">
+        <div id="menu">
+        <a class="menu" href="index.html">Startseite</a>
+    
+    <a class="menu" href="gruppe.html">Unsere Mitglieder</a>
+      <a class="menu" href="Vorfuerungen.html">Unsere Vorführungen</a>
+      <a class="menu" href="interview.html">Erfahrungen</a>
+      <a class="menu" href="besonderheiten.html">Besonderheiten</a>
+      <a class="menu" href="stueck.html">Unser Stück 2026/2027</a>
+      <a class="menu" href="tickets.html">Tickets</a>
+      <a class="menu" href="impressum.html">Impressum</a>
+      <span class="version">Version 1.32</span>
+      </div>
+        <div id="title">
+        <h1>Unsere Vorführungen</h1>
+        </div>
+        <div id="content">
+            <input type="text" id="eingabe"
+               placeholder="z.B Startseite,Tickets,Stück..">
+        <button class="suche" onclick="pruefen()">Suchen</button>
+              <script>
+        function pruefen() {
+            let text = document.getElementById("eingabe").value;
+
+            if (text.trim() === "Mitglieder") {
+                window.location.href = "gruppe.html";
+            } 
+            if (text.trim() === "Neues") {
+                window.location.href = "neues.html";
+            } 
+            if (text.trim() === "Startseite") {
+                window.location.href = "index.html";
+            } 
+             if (text.trim() === "Impressum") {
+                window.location.href = "impressum.html";
+            } 
+             if (text.trim() === "Erfahrungen") {
+                window.location.href = "interview.html";
+            } 
+             if (text.trim() === "Stück") {
+                window.location.href = "stueck.html";
+            } 
+             if (text.trim() === "Tickets") {
+                window.location.href = "tickets.html";
+            } 
+             if (text.trim() === "Vorführungen") {
+                window.location.href = "Vorfuerungen.html";
+            } 
+              if (text.trim() === "Besonderheiten") {
+                window.location.href = "besonderheiten.html";
+            } 
+        }
+    </script>
+    <br>
+    <br>
+    <h2></h2>
+   <div id="links">
+    <h2>Ein paar Beispiele</h2>
+    <ul>
+    <li><a href="wwtl4e.html">Who wants to live forever(2026)</a></li>
+    <li><a href="rf.html">Roter Faden(2023)</a></li>
+   </ul> 
+   </div>
+   <div id="rechts">
+   <h2>Liste von dem Rest</h2>
+   <table>
+    <tr><th>Name</th><th>Jahr</th><th>Leitung</th></tr>
+    <tr><td>Inner Child</td><td>2025</td><td>H.-S. Lichtenberg, J. Lüke und J. Fleischmann</td></tr>
+    <tr><td>Die Schatten der Vergangenheit</td><td>2024</td><td>A.Budde, F.Scholtissek, J.Fleischmann und J.Lüke</td></tr>
+    <tr><td>Open Doors(LIVE)</td><td>2022</td><td>A.Budde, J. Fleischmann und P.Hess</td></tr>
+    <tr><td>Open Doors(Digital)</td><td>2012</td><td>A.Budde, J. Fleischmann und P.Hess</td></tr>
+    <tr><td>Der Prinz von Pumpelonien</td><td>2019</td><td>F.Neumann und J.Hormann</td></tr>
+    <tr><td>WahnSinn?</td><td>2018</td><td>F.Neumann und J.Hormann</td></tr>
+    <tr><td>Equilibrum</td><td>2017</td><td>F.Neumann, L. v.d Krone und J.Wohlert</td></tr>
+    <tr><td>Trust in Trustable</td><td>2016</td><td>F.Neumann, L. v.d Krone und J.Wohlert</td></tr>
+    <tr><td>Wolken sind leicht</td><td>2015</td><td>S. und V. Bliecke</td></tr>
+    <tr><td>Somewhere over the Rainbow</td><td>2014</td><td>S. und V. Bliecke</td></tr>
+    <tr><td>Mitten im Märchen 2</td><td>2013</td><td>S. und V. Bliecke</td></tr>
+    <tr><td>Mitten im Märchen 1</td><td>2012</td><td>S. und V. Bliecke</td></tr>
+   </table>
+   
+   </div>
+   <img class="RF" src="Bilder/rfFoto.jpg" alt="Foto von dem Stück der Rote Faden">
+    </div>
+            </div>
+         </div>
+    <div id="unten">
+                <footer>Homepage Theater-Steinis | <a href="impressum.html">Impressum</a> | Informatik Facharbeit 2026</footer>
+            </div>
+         
+    </body>
+</html>

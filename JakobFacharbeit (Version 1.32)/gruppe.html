@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Mitglieder</title>
+        <link rel="stylesheet" href="format.css">
+    </head>
+     <body>
+        <div id="anfang">
+        <div id="all">
+        <div id="menu">
+        <a class="menu" href="index.html">Startseite</a>
+    <a class="menu" href="gruppe.html">Unsere Mitglieder</a>
+      <a class="menu" href="Vorfuerungen.html">Unsere Vorführungen</a>
+      <a class="menu" href="interview.html">Erfahrungen</a>
+      <a class="menu" href="besonderheiten.html">Besonderheiten</a>
+      <a class="menu" href="stueck.html">Unser Stück 2026/2027</a>
+      <a class="menu" href="tickets.html">Tickets</a>
+      <a class="menu" href="impressum.html">Impressum</a>
+      <span class="version">Version 1.32</span>
+      </div>
+        <div id="title">
+        <h1>Mitglieder</h1>
+        </div>
+        <div id="content">
+            <input type="text" id="eingabe"
+               placeholder="z.B Startseite,Tickets,Stück..">
+
+        <button class="suche" onclick="pruefen()">Suchen</button>
+              <script>
+        function pruefen() {
+            let text = document.getElementById("eingabe").value;
+
+            if (text.trim() === "Mitglieder") {
+                window.location.href = "gruppe.html";
+            } 
+            if (text.trim() === "Neues") {
+                window.location.href = "neues.html";
+            } 
+            if (text.trim() === "Startseite") {
+                window.location.href = "index.html";
+            } 
+             if (text.trim() === "Impressum") {
+                window.location.href = "impressum.html";
+            } 
+             if (text.trim() === "Erfahrungen") {
+                window.location.href = "interview.html";
+            } 
+             if (text.trim() === "Stück") {
+                window.location.href = "stueck.html";
+            } 
+             if (text.trim() === "Tickets") {
+                window.location.href = "tickets.html";
+            } 
+             if (text.trim() === "Besonderheiten") {
+                window.location.href = "besonderheiten.html";
+            } 
+        }
+    </script>
+    <br>
+    <br>
+     
+    <div id="linkswir">
+    <table class="wir">
+<tr><th class="wir">Name</th><th class="wir">Klasse</th><th class="wir">Mitglied seit</th></tr>
+<tr><td class="wir">Julia Hormann<span> (Leitende Lehrkraft)</span></td><td class="wir">Lehrkraft</td><td class="wir">2014</td></tr>
+<tr><td class="wir">Jelle Lüke<span> (Leitung)</span></td><td class="wir">Q2</td><td class="wir">2019</td></tr>
+<tr><td class="wir">Hanna-Sophie Lichtenberg<span> (Leitung)</span></td><td class="wir">Q2</td><td class="wir">2018</td></tr>
+<tr><td class="wir">Richard Kudella<span> (Leitung)</span></td><td class="wir">10d</td><td class="wir">2022</td></tr>
+<tr><td class="wir">Jakob Stein<span class="dev"> (Homepage Dev.)</span></td><td class="wir">9c</td><td class="wir">2022</td></tr>
+<tr><td class="wir">Henry Kudella</td><td class="wir">9d</td><td class="wir">2022</td></tr>
+<tr><td class="wir">Anni Schulte</td><td class="wir">9b</td><td class="wir">2022</td></tr>
+<tr><td class="wir">Nele Johannsen</td><td class="wir">6b</td><td class="wir">2025</td></tr>
+<tr><td class="wir">Nayla Thomae</td><td class="wir">9b</td><td class="wir">2022</td></tr>
+<tr><td class="wir">Marleen Ruch</td><td class="wir">7b</td><td class="wir">2024</td></tr>
+<tr><td class="wir">Gesa</td><td class="wir">5a</td><td class="wir">2026</td></tr>
+<tr><td class="wir">Finn Wormitt</td><td class="wir">6c</td><td class="wir">2026</td></tr>
+<tr><td class="wir">Iyed Smaoui</td><td class="wir">5c</td><td class="wir">2026</td></tr>
+<tr><td class="wir">Lotta Vollmert</td><td class="wir">7d</td><td class="wir">2025</td></tr>
+<tr><td class="wir">Patricia Podeszwa</td><td class="wir">9d</td><td class="wir">2022</td></tr>
+<tr><td class="wir">Merve Kandit</td><td class="wir">5a</td><td class="wir">2026</td></tr>
+<tr><td class="wir">Adrian Schneider</td><td class="wir">9b</td><td class="wir">2021</td></tr>
+<tr><td class="wir">Mia Walla</td><td class="wir">9c</td><td class="wir">2022</td></tr>
+<tr><td class="wir">Emilia Lara</td><td class="wir">5a</td><td class="wir">2026</td></tr>
+<tr><td class="wir">Jana Knippfeld</td><td class="wir">9c</td><td class="wir">2023</td></tr>
+<tr><td class="wir">Andrew Schmidt</td><td class="wir">9c</td><td class="wir">2023</td></tr>
+    </table>
+    </div>
+   <button class="gruppe" onclick="document.location='personen.html'">Gesichter des Theaters</button>
+   <table class="wir">
+    <tr><th class="wir">Name</th><th class="wir">Klasse</th><th class="wir">Mitglied seit</th></tr>
+    <tr><td class="wir">Juri Böck</td><td class="wir">10a</td><td class="wir">2021</td></tr>
+<tr><td class="wir">Lilli</td><td class="wir">5c</td><td class="wir">2026</td></tr>
+<tr><td class="wir">Emma Gisbrecht</td><td class="wir">5c</td><td class="wir">-</td></tr>
+<tr><td class="wir">Lena Steffenhagen</td><td class="wir">6b</td><td class="wir">2026</td></tr>
+<tr><td class="wir">Summer Lena Piosek</td><td class="wir">8a</td><td class="wir">2025</td></tr>
+<tr><td class="wir">Enya Ostermann</td><td class="wir">8a</td><td class="wir">2025</td></tr>
+<tr><td class="wir">Kira Meier</td><td class="wir">5c</td><td class="wir">2026</td></tr>
+<tr><td class="wir">Amy Lee Krieger</td><td class="wir">5c</td><td class="wir">2026</td></tr>
+<tr><td class="wir">Lisa Krage</td><td class="wir">7d</td><td class="wir">2024</td></tr>
+<tr><td class="wir">Sophie</td><td class="wir">5c</td><td class="wir">2026</td></tr>
+<tr><td class="wir">Alexa</td><td class="wir">7d</td><td class="wir">2025</td></tr>
+<tr><td class="wir">Lucy</td><td class="wir">7d</td><td class="wir">2025</td></tr>
+<tr><td class="wir">Marie</td><td class="wir">-</td><td class="wir">-</td></tr>
+<tr><td class="wir">Arian Struml</td><td class="wir">5c</td><td class="wir">2026</td></tr>
+<tr><td class="wir">Emma</td><td class="wir">-</td><td class="wir">-</td></tr>
+<tr><td class="wir">Eliana Birkle</td><td class="wir">7d</td><td class="wir">2024</td></tr>
+<tr><td class="wir">Svenja</td><td class="wir">7b</td><td class="wir">-</td></tr>
+<tr><td class="wir">Yusufhan Cakir</td><td class="wir">7d</td><td class="wir">2026</td></tr>
+<tr><td class="wir">Hanna</td><td class="wir">7d</td><td class="wir">2024</td></tr>
+<tr><td class="wir">Alissa Glotov</td><td class="wir">7d</td><td class="wir">2025</td></tr>
+<tr><td class="wir">Tom Ratay</td><td class="wir">9c</td><td class="wir">2022</td></tr>
+   </table>
+   
+
+
+   <footer class="u">Alle Angaben wurden mit einer <br>Einverständniserklärung genehmigt.
+    <br>Siehe Impressum
+   </footer>
+    </div>
+  </div>
+         <div id="unten">
+                <footer>Homepage Theater-Steinis | <a href="impressum.html">Impressum</a> | Informatik Facharbeit 2026</footer>
+            </div>
+            </div>
+    </body>
+    </html>
